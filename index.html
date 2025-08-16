@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atlético Madrid</title>
+  <link rel="icon" href="image/atl-Photoroom.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="image/atl.jpeg" alt="Atlético Madrid Logo" height="60">
+      <h1>Atlético Madrid</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#tarihce">Tarihçe</a></li>
+        <li><a href="#stad">Stadyum</a></li>
+        <li><a href="#teknik">Teknik Kadro</a></li>
+        <li><a href="#basarilar">Başarılar</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="tarihce">
+      <h2>Kulüp Tarihçesi</h2>
+      <p>Atlético Madrid, 1903 yılında kurulmuş bir İspanyol futbol kulübüdür. La Liga'nın köklü takımlarından biridir...</p>
+    </section>
+
+    <section id="stad">
+      <h2>Stadyum</h2>
+      <p>Atlético Madrid maçlarını Madrid'deki modern stadyumu Wanda Metropolitano'da oynamaktadır.</p>
+    </section>
+
+    <section id="teknik">
+      <h2>Teknik Kadro</h2>
+      <ul>
+        <li>Teknik Direktör: Diego Simeone</li>
+        <li>Takım Kaptanı: Koke</li>
+      </ul>
+    </section>
+
+    <section id="oyuncular">
+        <h2>Oyuncular</h2>
+        <div class="oyuncu-kartlari">
+          <div class="oyuncu-kart" onclick="gosterModal('griezmann')">
+            <img src="image/griezmann.jpg" alt="Antoine Griezmann">
+            <h3>Antoine Griezmann</h3>
+            <p>Forvet</p>
+          </div>
+          <div class="oyuncu-kart" onclick="gosterModal('koke')">
+            <img src="image/koke.jpg" alt="Koke">
+            <h3>Koke</h3>
+            <p>Orta Saha</p>
+          </div>
+          <div class="oyuncu-kart" onclick="gosterModal('oblak')">
+            <img src="image/oblak.jpg" alt="Jan Oblak">
+            <h3>Jan Oblak</h3>
+            <p>Kaleci</p>
+          </div>
+        </div>
+      </section>
+      
+      <!-- Modal -->
+      <div id="oyuncuModal" class="modal">
+        <div class="modal-icerik">
+          <span class="kapat" onclick="kapatModal()">&times;</span>
+          <h3 id="modalBaslik"></h3>
+          <p id="modalIcerik"></p>
+        </div>
+      </div>            
+
+    <section id="basarilar">
+      <h2>Başarılar</h2>
+      <ul>
+        <li>La Liga Şampiyonluğu: 11 kez</li>
+        <li>UEFA Avrupa Ligi: 3 kez</li>
+        <li>UEFA Süper Kupa: 3 kez</li>
+      </ul>
+    </section>
+
+    <section id="iletisim">
+      <h2>İletişim</h2>
+      <p>Resmi site: <a href="https://en.atleticodemadrid.com" target="_blank">atleticodemadrid.com</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Atlético Madrid Bilgi Sayfası. Tüm hakları saklıdır.</p>
+    <div class="socials">
+      <a href="https://twitter.com/atletienglish" target="_blank">Twitter</a> |
+      <a href="https://www.instagram.com/atleticodemadrid/" target="_blank">Instagram</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
